@@ -1,0 +1,40 @@
+body{
+    
+    margin: 0px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+   flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+   
+}
+.box{
+    width:100px;
+    height: 100px;
+    font-family: Tahoma;
+    font-size: 40px;
+    text-align: center;
+    line-height: 100px;
+    border-top: 1px solid #687291;
+
+}
+.box:nth-child(odd) {
+    background-color: #dfe1e7;
+}
+
+.box:nth-child(even) {
+    background-color: #eeeff2;
+}
+
+.special {
+    background-color:rgba(128, 128, 128, 0.179);
+    border: 2px solid black;
+    color: rgba(128, 128, 128, 0.154);
+    line-height: 100px;
+}
